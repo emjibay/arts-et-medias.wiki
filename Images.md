@@ -8,45 +8,19 @@ This documentation is presented so that if you were to submit images to us, you 
 ![](https://static.arts-et-medias.net/images/arts-et-medias-image-guides.png)
 
 
-## Content Types
+## Contexts
 
-Each content type may present images with different ratios.
-
-### Project / Artwork
-
-TODO
+Each context may present images with different ratios. Below are the details for each so you can prepare images properly so they work for each context. 
 
 
-### Article
+### Piece Details Page
 
 TODO
 
 
-### Book
-
-TODO
+### Piece Index Tile
 
 
-### Event
-
-TODO
-
-
-### People
-
-TODO
-
-
-### Organization
-
-TODO
-
-
-### Media
-
-TODO
-
-
-### Academic Program
+### Sidebar
 
 TODO
