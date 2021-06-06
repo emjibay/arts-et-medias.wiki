@@ -14,12 +14,32 @@ This documentation is presented so that if you were to submit images to us, you 
 
 ## Contexts
 
-Each context may present images with different ratios. Below are the details for each so you can prepare images properly so they work for each context. 
+Each context may present images with [different ratios](https://github.com/emjibay/arts-et-medias/wiki/Images#ratios-used). Below are the details for each so you can prepare images properly so they work for each context. 
 
 
 ### Piece Details Page
 
-TODO
+The hero image for content pieces use the 2:1 ratio for all breakpoints.
+
+
+#### Book Cover Image
+
+Book covers are different in that books are most often in [portrait](https://en.wikipedia.org/wiki/Page_orientation). The details page of books stretches images to fit in a specific width, and shows the full height.
+
+Below are the amount of columns in which the image is fitted:
+
+- mobile and above: 3 columns (out of 6)
+- tablet and above: 4 columns (out of 12)
+
+
+#### Person Profile Picture
+
+Profile pictures are presented as a square, so whatever width exceeds the square is cropped. In this case, ensure that the focal point fits within a square.
+
+Below are the amount of columns in which the image is fitted:
+
+- mobile and above: 6 columns (out of 6)
+- tablet and above: 4 columns (out of 12), in the sidebar
 
 
 ### Piece Index Tile
