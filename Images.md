@@ -3,9 +3,13 @@ _Arts & Médias_ presents images that fit in only a few [ratios](https://en.wiki
 This documentation is presented so that if you were to submit images to us, you can understand how to ensure that the focal point of the image is visible at all [breakpoints](https://github.com/emjibay/arts-et-medias/wiki/Breakpoints).
 
 
-## Image Ratios Used
+## Specs
 
-![](https://static.arts-et-medias.net/images/arts-et-medias-image-guides.png)
+- Images weight should not exceed 300kb.
+
+- Images should be provided at 1280px x 720px.
+
+- The context in which images are presented will dictate at what ratio the image will be presented. When the images are presented in another ratio than 16:9, the top and bottom of the image will be cropped. Continue reading to obtain guidance on how to ensure the image's main focal point is not cropped out.
 
 
 ## Contexts
@@ -24,3 +28,8 @@ TODO
 ### Sidebar
 
 TODO
+
+
+## Ratios Used
+
+![](https://static.arts-et-medias.net/images/arts-et-medias-image-guides.png)
