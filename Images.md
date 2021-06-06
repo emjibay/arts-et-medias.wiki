@@ -3,6 +3,9 @@ _Arts & Médias_ presents images that fit in only a few [ratios](https://en.wiki
 This documentation is presented so that if you were to submit images to us, you can understand how to ensure that the focal point of the image is visible at all [breakpoints](https://github.com/emjibay/arts-et-medias/wiki/Breakpoints).
 
 
+---
+
+
 ## Specs
 
 - Images weight should not exceed 300kb.
@@ -10,6 +13,9 @@ This documentation is presented so that if you were to submit images to us, you 
 - Images should be provided at 1280px x 720px.
 
 - The context in which images are presented will dictate at what ratio the image will be presented. When the images are presented in another ratio than 16:9, the top and bottom of the image will be cropped. Continue reading to obtain guidance on how to ensure the image's main focal point is not cropped out.
+
+
+---
 
 
 ## Contexts
@@ -44,8 +50,47 @@ Below are the amount of columns in which the image is fitted:
 
 ### Piece Index Tile
 
+When a piece is previewed in a list, whether it's on the index page of the piece content or a feature page (e.g. home page, discover page, etc.), its hero image is presented using the 4:1 ratio.
+
+This means there is only a slim band in the hero image that is visible.
+
+This explains why logos—which are likely only used for some events or some organizations—are presented with a lot of whitespace around them. If it weren't the case, the logos would cropped, which should be avoided.
+
+
+### Featured Piece Tile (in Main)
+
+The featured piece tile is not often used. This component is sometimes present in the sidebar (e.g. the [About page](https://arts-et-medias.net/en/about)) or in some other contexts (e.g. the [error template](https://arts-et-medias.net/en/error)).
+
+The featured piece tile may be visible at the top of the main index page of each content type if a [sponsor choose to support that](https://arts-et-medias.net/en/advertise).
+
+The [home page](https://arts-et-medias.net/en/) and the [articles main index page](https://arts-et-medias.net/en/articles) both showcase a featured piece tile, that of a featured article.
+
+Below are the ratios used for the hero image per breakpoint:
+
+- mobile and above: 2:1
+- large desktop and above: 3:1
+- very large desktop and above: 4:1
+
+
+#### Featured Article on Home Page
+
+The home page's featured article makes an exception in that it presents the hero image with the following ratios:
+
+- mobile and above: 8:3
+- tablet and above: 2:1
+
+
+#### Featured Book Tile
+
+As discussed above, a book cover is a unique case. In this component, the book cover is fitted and centered in the amount of columns alloted to the component.
+
 
 ### Sidebar
+
+TODO
+
+
+### Featured Piece (in Main)
 
 TODO
 
