@@ -8,6 +8,11 @@ This documentation is presented here for editors to have a references, but also 
 
 ## Specs
 
+- Formats
+  - JPGs are favoured over PNGs;
+  - GIFs, animated or not, are not accepted;
+  - WEBP are not accepted at this time.
+
 - Images weight should not exceed 300kb.
 
 - Images should be provided at 1280px x 720px.
