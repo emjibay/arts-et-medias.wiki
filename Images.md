@@ -8,11 +8,21 @@ This documentation is presented here for editors to have a references, but also 
 
 ## 1. Specs
 
-- Images weight should not exceed 300kb.
 
-- Images should be provided at 1280px x 720px.
+### 1.1 Technical Specs
 
-- The context in which images are presented will dictate at what ratio the image will be presented. When the images are presented in another ratio than 16:9, the top and bottom of the image will be cropped. Continue reading to obtain guidance on how to ensure the image's main focal point is not cropped out.
+- **File Size**: Images should not exceed 300kb.
+
+- **Dimensions**: Images should be provided at 1280px x 720px.
+
+- **Ratio**: The context in which images are presented will dictate at what ratio the image will be presented. When the images are presented in another ratio than 16:9, the top and bottom of the image will be cropped. Continue reading to obtain guidance on how to ensure the image's main focal point is not cropped out.
+
+
+### 1.2 Informational Specs
+
+- **Alt Text**: All images—except logos and portraits—require alternative text, so that sight-impaired users can obtain a description of the image. Read [this article on the subject](https://moz.com/learn/seo/alt-text) for more information.
+
+- **Credit and Copyrights**: Photographers and copyright holders must be credited.
 
 
 ---
