@@ -6,12 +6,7 @@ This documentation is presented here for editors to have a references, but also 
 ---
 
 
-## Specs
-
-- Formats
-  - JPGs are favoured over PNGs;
-  - GIFs, animated or not, are not accepted;
-  - WEBP are not accepted at this time.
+## 1. Specs
 
 - Images weight should not exceed 300kb.
 
@@ -23,17 +18,17 @@ This documentation is presented here for editors to have a references, but also 
 ---
 
 
-## Contexts
+## 2. Contexts
 
 Each context may present images with [different ratios](https://github.com/emjibay/arts-et-medias/wiki/Images#ratios-used). Below are the details for each so you can prepare images properly so they work for each context. 
 
 
-### Piece Details Page
+### 2.1 Piece Details Page
 
 The hero image for content pieces use the 2:1 ratio for all breakpoints.
 
 
-#### Book Cover Image
+#### 2.1.1 Book Cover Image
 
 Book covers are different in that books are most often in [portrait](https://en.wikipedia.org/wiki/Page_orientation). The details page of books stretches images to fit in a specific width, and shows the full height.
 
@@ -43,7 +38,7 @@ Below are the amount of columns in which the image is fitted:
 - tablet and above: 4 columns (out of 12)
 
 
-#### Person Profile Picture
+#### 2.1.2 Person Profile Picture
 
 Profile pictures are presented as a square, so whatever width exceeds the square is cropped. In this case, ensure that the focal point fits within a square.
 
@@ -53,7 +48,7 @@ Below are the amount of columns in which the image is fitted:
 - tablet and above: 4 columns (out of 12), in the sidebar
 
 
-### Piece Index Tile
+### 2.2 Piece Index Tile
 
 When a piece is previewed in a list, whether it's on the index page of the piece content or a feature page (e.g. home page, discover page, etc.), its hero image is presented using the 4:1 ratio.
 
@@ -62,7 +57,7 @@ This means there is only a slim band in the hero image that is visible.
 This explains why logos—which are likely only used for some events or some organizations—are presented with a lot of whitespace around them. If it weren't the case, the logos would cropped, which should be avoided.
 
 
-### Featured Piece Tile (in Main)
+### 2.3 Featured Piece Tile
 
 The featured piece tile is not often used. This component is sometimes present in the sidebar (e.g. the [About page](https://arts-et-medias.net/en/about)) or in some other contexts (e.g. the [error template](https://arts-et-medias.net/en/error)).
 
@@ -77,7 +72,7 @@ Below are the ratios used for the hero image per breakpoint:
 - very large desktop and above: 4:1
 
 
-#### Featured Article on Home Page
+#### 2.3.1 Featured Article on Home Page
 
 The home page's featured article makes an exception in that it presents the hero image with the following ratios:
 
@@ -85,21 +80,16 @@ The home page's featured article makes an exception in that it presents the hero
 - tablet and above: 2:1
 
 
-#### Featured Book Tile
+#### 2.3.2 Featured Book Tile
 
 As discussed above, a book cover is a unique case. In this component, the book cover is fitted and centered in the amount of columns alloted to the component.
 
 
-### Sidebar
-
-TODO
+---
 
 
-### Featured Piece (in Main)
-
-TODO
-
-
-## Ratios Used
+## 3. Ratios Used
 
 ![](https://static.arts-et-medias.net/images/arts-et-medias-image-guides.png)
+
+The Photoshop file for this image—which contains [guides](https://helpx.adobe.com/photoshop/using/grid-guides.html)—is [available for download](https://static.arts-et-medias.net/images/arts-et-medias-image-guides.psd) if you'd like to have a boilerplate file to prepare your images.
